@@ -8,7 +8,7 @@ import subprocess
 import platform
 from termcolor import colored
 
-CHANNEL_URL = "https://youtube.com/@hackers_colony_tech?si=4ShUWvlCJUNi749h"
+CHANNEL_URL = "https://youtube.com/@anubhabteam?si=JrkGL36okWUVxs5Z"
 
 
 def open_url(url):
