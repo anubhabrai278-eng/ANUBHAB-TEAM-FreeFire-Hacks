@@ -10,7 +10,7 @@ apt update && apt upgrade -y
  pkg install git
 ```
 ```sh
-git clone https://github.com/Hackerscolonyofficial/HCO-FreeFire-Hacks
+git clone https://github.com/anubhabrai278-eng/ANUBHAB-TEAM-FreeFire-Hacks.git
 ```
 ```sh
 cd ANUBHAB-TEAM-FreeFire-Hacks
@@ -28,6 +28,6 @@ Now to use this tool you will be automatically redirected to our YouTube channel
 click on Bell icon and come back to Termux and you Will be able to use this tool for free
 
 Hope & You Love the tool
-𝗔𝗻𝘆 𝗘𝗿𝗿𝗼𝗿 𝗥𝗲𝗮𝗰𝗵 𝘂𝘀 𝗮𝘁 👇🏼👇🏼 https://chat.whatsapp.com/Ha3goS71RamKMeCq2CJLwe
+𝗔𝗻𝘆 𝗘𝗿𝗿𝗼𝗿 𝗥𝗲𝗮𝗰𝗵 𝘂𝘀 𝗮𝘁 👇🏼👇🏼 9743936980
 
 
